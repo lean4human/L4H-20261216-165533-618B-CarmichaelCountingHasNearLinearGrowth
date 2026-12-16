@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-165533-618B-CarmichaelCountingHasNearLinearGrowth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "be54c59774c304b13c1acb2278de983aa8309b39153e1f449eecadeb511af93c",
+      "source": {
+        "revision": "0be8cf0ddd6a5cd459c0c5b76e800e5a1fa7c2c8",
+        "path": "README.md",
+        "sha256": "5b5da23ed36fc61828060b0f2ea89b5a324cb0f532d32062b3df3c7e3663e45e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "On pseudoprimes and Carmichael numbers, printed page 201, conjecture in the paragraph following equation (6). The counting function is defined just after equation (2).",
+        "prior_credit": "Paul Erdős posed the conjecture in 1956. W. R. Alford, Andrew Granville, and Carl Pomerance proved a quantitative lower bound in their infinitude theorem. Jared Duker Lichtman improved the fixed-exponent bound. The later full counting result is credited to Jensen Kohlmeyer, Liam Kruer, Will Howe, and Grant Huffman, with Lean formalization by Kohlmeyer and Kruer."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $C(x)$ count the Carmichael numbers not exceeding the real number $x$. Is it true that for every real $\\varepsilon>0$ there exists a real threshold $X$ such that $C(x)>x^{1-\\varepsilon}$ for every real $x>X$?",
+          "title": "Erdős’s conjecture on the near-linear growth of the Carmichael counting function",
+          "value": "Formalizing the original strict power lower bounds gives a precise target for the growth of all Carmichael numbers and makes the dependence of the threshold on the exponent loss explicit."
+        },
+        "zh": {
+          "statement": "对实数 $x$，以 $C(x)$ 表示不超过 $x$ 的卡迈克尔数的个数。是否对每个实数 $\\varepsilon>0$，都存在实数阈值 $X$，使得每个实数 $x>X$ 都满足 $C(x)>x^{1-\\varepsilon}$？",
+          "title": "埃尔德什的卡迈克尔数计数函数近线性增长猜想",
+          "value": "将原文的严格幂下界形式化，可以精确表达所有卡迈克尔数的增长，并明确阈值依赖于指数损失。"
+        }
+      }
+    }
+  }
 }
